@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LEXIA - Alfabetización Jurídica Digital, herramienta interactiva guiada por Lexia">
+  <title>LEXIA | Alfabetización Jurídica Digital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenidoPrincipal">Saltar al contenido principal</a>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar" aria-label="Navegación de LEXIA" aria-hidden="false">
+      <div class="sidebar-heading"><div class="brand"><div class="brand-icon" aria-hidden="true">⚖</div><div><span>LEXIA</span><strong>Alfabetización Jurídica Digital</strong></div></div><button class="sidebar-close" id="closeSidebar" aria-label="Cerrar menú">×</button></div>
+      <nav class="main-menu" aria-label="Secciones">
+        <span class="menu-group-label">Entrada</span>
+        <button class="menu-item active" data-section="inicio" aria-current="page"><span aria-hidden="true">🏠</span><span>Inicio</span></button>
+        <button class="menu-item" data-section="diagnostico"><span aria-hidden="true">🧭</span><span>Orientación</span></button>
+        <span class="menu-group-label">Aprendizaje</span>
+        <button class="menu-item" data-section="modulos"><span aria-hidden="true">📚</span><span>Módulos</span></button>
+        <button class="menu-item" data-section="recursos" hidden><span aria-hidden="true">🧩</span><span>Recursos</span></button>
+        <button class="menu-item" data-section="evaluacion"><span aria-hidden="true">✅</span><span>Autoevaluación</span></button>
+        <button class="menu-item" data-section="fuentes"><span aria-hidden="true">🔗</span><span>Fuentes oficiales</span></button>
+        <span class="menu-group-label">Seguimiento</span>
+        <button class="menu-item" data-section="foro"><span aria-hidden="true">💬</span><span>Mis reflexiones</span></button>
+        <button class="menu-item" data-section="progreso"><span aria-hidden="true">📊</span><span>Progreso</span></button>
+        <button class="menu-item" data-section="privacidad"><span aria-hidden="true">🛡️</span><span>Privacidad y datos</span></button>
+      </nav>
+      <div class="progress-card">
+        <p>Tu progreso general</p>
+        <div class="circle-progress" id="circleProgress" role="progressbar" aria-label="Progreso general" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="generalProgress">0%</span></div>
+        <small id="progressMessage">Comienza con la orientación</small>
+        <div class="mini-stats">
+          <div><span>📚 Módulos</span><strong id="moduleCountMini">0/4</strong></div>
+          <div hidden><span>🧩 Recursos</span><strong id="resourceCountMini">0/18</strong></div>
+          <div><span>✅ Promedio</span><strong id="gradeMini">0%</strong></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="contenidoPrincipal" tabindex="-1">
+      <header class="topbar">
+        <button class="hamburger" id="toggleSidebar" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="sidebar">☰</button>
+        <h1>LEXIA</h1>
+        <div class="top-actions">
+          <button id="openSearch" aria-label="Buscar en LEXIA" title="Buscar">🔎</button>
+          <button class="notification" id="openNotifications" aria-label="Ver notificaciones" title="Notificaciones">🔔<span id="notificationCount">3</span></button>
+          <button id="openMessages" aria-label="Ver mensajes de Lexia" title="Mensajes">💬</button>
+          <div class="user" aria-label="Perfil del estudiante"><div class="avatar-mini">E</div><span>Estudiante</span></div>
+        </div>
+      </header>
+
+      <section class="section active-section" id="inicio">
+        <div class="hero presentation-hero">
+          <div class="hero-content presentation-copy">
+            <span class="module-label hero-kicker">LEXIA · Alfabetización Jurídica Digital</span>
+            <h2>Herramienta interactiva para consultar, verificar y comunicar fuentes oficiales.</h2>
+            <p class="speech hero-lead">Aprende a localizar normas y jurisprudencia, evaluar su confiabilidad, organizar evidencias y producir documentos jurídicos claros, éticos y verificables.</p>
+            <div class="hero-value-grid" aria-label="Características principales de LEXIA">
+              <article><span aria-hidden="true">⚖️</span><strong>Rigor jurídico</strong><small>Consulta en fuentes oficiales.</small></article>
+              <article><span aria-hidden="true">🧭</span><strong>18 recursos y actividades digitales</strong><small>Videos, tutoriales, guías, tablas y situaciones.</small></article>
+              <article><span aria-hidden="true">✅</span><strong>40 preguntas de autoevaluación</strong><small>Selección múltiple con retroalimentación formativa.</small></article>
+            </div>
+            <div class="hero-actions"><button class="primary-btn hero-primary" data-section-target="diagnostico">Iniciar orientación</button><button class="secondary-btn hero-secondary" data-section-target="modulos">Explorar módulos</button></div>
+            <div class="local-mode-note hero-note"><strong>Modo local:</strong> tu avance se guarda automáticamente en este dispositivo.</div>
+          </div>
+          <div class="hero-avatar hero-avatar-main presentation-lexia">
+            <div class="lexia-orbit" aria-hidden="true"><span>SUIN</span><span>Cortes</span><span>Citas</span></div>
+            <img src="assets/lexia-variantes/lexia-portada.png" alt="Lexia, guía jurídica digital">
+            <div class="lexia-floating-card"><span>Hola, soy Lexia</span><strong>Te acompaño paso a paso</strong></div>
+          </div>
+        </div>
+        <div class="course-summary">
+          <article><strong>4</strong><span>Módulos formativos</span></article>
+          <article><strong id="resourceTotal">18</strong><span>Recursos y actividades digitales</span></article>
+          <article><strong>40</strong><span>Preguntas de autoevaluación</span></article>
+          <article><strong id="homeProgress">0%</strong><span>Progreso actual</span></article>
+        </div>
+        <div class="section-title"><span></span><h3>Tu siguiente paso</h3></div>
+        <button class="route-btn" id="continueRoute">Continuar ruta recomendada <span>›</span></button>
+      </section>
+
+      <section class="section" id="diagnostico">
+        <div class="content-header"><h2>Orientación inicial</h2><p>Responde ocho preguntas para recibir una sugerencia de ruta. Esta orientación no genera calificación; su finalidad es sugerir una ruta de aprendizaje dentro de LEXIA.</p></div>
+        <div class="lexia-guide-card"><img src="assets/lexia-variantes/lexia-mini.png" alt="Lexia"><div><span>Consejo de Lexia</span><strong>Responde con honestidad.</strong><p>No es una prueba ni una medición formal; me ayuda a sugerirte por dónde empezar y qué reforzar primero.</p></div></div>
+        <div id="diagnosticForm" class="evaluation-list"></div>
+        <div id="diagnosticResult" class="result-panel" aria-live="polite"></div>
+      </section>
+
+      <section class="section" id="modulos">
+        <div class="content-header split-header"><div><h2>Módulos formativos</h2><p>Completa sus actividades y la autoevaluación correspondiente para revisar tu avance en cada módulo.</p></div><span class="header-pill" id="moduleHeaderProgress">0 de 4 finalizados</span></div>
+        <div class="lexia-guide-card lexia-guide-inline"><img src="assets/lexia-variantes/lexia-mini.png" alt="Lexia"><div><span>Ruta sugerida</span><strong>Avanza por módulos, no por recursos sueltos.</strong><p>Cada módulo está diseñado para llevarte de la localización de fuentes a la comunicación jurídica verificable.</p></div></div>
+        <div class="module-tabs" id="moduleTabs" role="tablist" aria-label="Módulos"></div>
+        <div class="module-panels" id="modulePanels"></div>
+      </section>
+
+      <section class="section" id="recursos">
+        <div class="content-header"><h2>Centro de actividades</h2><p>Explora lecturas, prácticas, ejercicios de respuesta y autoevaluaciones organizadas por módulo.</p></div>
+        <div class="resource-toolbar"><label for="resourceFilter">Filtrar por módulo</label><select id="resourceFilter"><option value="all">Todos los módulos</option><option value="1">Módulo 1</option><option value="2">Módulo 2</option><option value="3">Módulo 3</option><option value="4">Módulo 4</option></select></div>
+        <div class="resource-accordion" id="resourceAccordion"></div>
+      </section>
+
+      <section class="section" id="evaluacion">
+        <div class="content-header split-header"><div><h2>Autoevaluación por módulos</h2><p>Cada módulo contiene 10 preguntas de selección múltiple con única respuesta. Haz clic en el módulo para desplegar su autoevaluación; puedes repetirla y se conserva tu mejor resultado.</p></div><span class="header-pill" id="evaluationAverage">Promedio de autoevaluaciones: 0%</span></div>
+        <div class="lexia-guide-card"><img src="assets/lexia-variantes/lexia-mini.png" alt="Lexia"><div><span>Antes de responder</span><strong>Piensa como si resolvieras un caso real.</strong><p>Las preguntas evalúan criterio: fuente oficial, vigencia, trazabilidad, organización y comunicación ética.</p></div></div>
+        <div class="evaluation-list" id="evaluationList"></div>
+      </section>
+
+      <section class="section" id="foro">
+        <div class="content-header"><h2>Mis reflexiones</h2><p>Registra aprendizajes, preguntas y conclusiones personales durante la herramienta. Tus reflexiones se almacenan únicamente en este dispositivo en la versión local.</p></div>
+        <div class="lexia-guide-card"><img src="assets/lexia-variantes/lexia-mini.png" alt="Lexia"><div><span>Bitácora de aprendizaje</span><strong>Convierte dudas en evidencia de avance.</strong><p>Escribe qué fuente te costó verificar, qué criterio aplicaste y qué harías distinto en una búsqueda real.</p></div></div>
+        <div class="forum-box">
+          <label for="forumMessage"><strong>Nueva participación</strong></label>
+          <textarea id="forumMessage" maxlength="1200" placeholder="Comparte una dificultad o aprendizaje..."></textarea>
+          <div class="form-row"><small id="forumCounter">0/1200</small><button id="publishForum">Guardar reflexión</button></div>
+          <div id="forumStatus" class="sr-status" aria-live="polite"></div>
+          <div id="forumPosts"></div>
+        </div>
+      </section>
+
+      <section class="section" id="progreso">
+        <div class="content-header split-header"><div><h2>Progreso y resultados</h2><p>Resumen de la orientación inicial, actividades, autoevaluaciones y finalización de módulos.</p></div><button class="secondary-btn compact" id="exportProgress">Descargar resumen del progreso</button></div>
+        <div class="lexia-guide-card lexia-guide-inline"><img src="assets/lexia-variantes/lexia-mini.png" alt="Lexia"><div><span>Lectura del avance</span><strong>No mires solo el resultado.</strong><p>Un buen progreso combina actividades completas, autoevaluación realizada y reflexión sobre el uso responsable de fuentes digitales.</p></div></div>
+        <div class="grade-summary" id="gradeSummary"></div>
+        <div class="progress-detail" id="progressDetail"></div>
+        <button class="danger-link" id="resetProgress">Reiniciar datos locales</button>
+      </section>
+
+      <section class="section" id="fuentes">
+        <div class="content-header"><h2>Fuentes jurídicas oficiales</h2><p>Consulta fuentes institucionales, revisa el estado informado, identifica autoridad, fecha y datos del documento, y contrasta con la publicación oficial cuando corresponda.</p></div>
+        <div class="lexia-guide-card"><img src="assets/lexia-variantes/lexia-mini.png" alt="Lexia"><div><span>Regla de oro</span><strong>Si no puedes verificarla, no la uses como soporte principal.</strong><p>Conserva enlace, fecha de consulta e identificación completa de la norma, providencia o documento consultado.</p></div></div>
+        <div class="official-sources">
+          <article><span aria-hidden="true">⚖️</span><div><h3>SUIN-Juriscol</h3><p>Sistema Único de Información Normativa para consultar normas del ordenamiento colombiano.</p><a href="https://www.suin-juriscol.gov.co/" target="_blank" rel="noopener noreferrer">Consultar SUIN-Juriscol <span class="sr-only">(abre en una pestaña nueva)</span></a></div></article>
+          <article><span aria-hidden="true">🏛️</span><div><h3>Corte Constitucional</h3><p>Relatoría y consulta de sentencias de constitucionalidad, tutela y unificación.</p><a href="https://www.corteconstitucional.gov.co/relatoria/" target="_blank" rel="noopener noreferrer">Consultar la Relatoría <span class="sr-only">(abre en una pestaña nueva)</span></a></div></article>
+          <article><span aria-hidden="true">📚</span><div><h3>Corte Suprema de Justicia</h3><p>Jurisprudencia y relatorías oficiales de las salas de la Corte Suprema.</p><a href="https://cortesuprema.gov.co/corte/index.php/jurisprudencia/" target="_blank" rel="noopener noreferrer">Consultar Jurisprudencia – Relatorías <span class="sr-only">(abre en una pestaña nueva)</span></a></div></article>
+          <article><span aria-hidden="true">📜</span><div><h3>Consejo de Estado</h3><p>Consulta de jurisprudencia y acceso a Mi Relatoría de la jurisdicción contencioso administrativa.</p><a href="https://www.consejodeestado.gov.co/buscador-de-jurisprudencia2/index.htm" target="_blank" rel="noopener noreferrer">Consultar Jurisprudencia / Mi Relatoría <span class="sr-only">(abre en una pestaña nueva)</span></a></div></article>
+          <article><span aria-hidden="true">🔎</span><div><h3>Gestor Normativo</h3><p>Normas, jurisprudencia, conceptos y documentos del Departamento Administrativo de la Función Pública.</p><a href="https://www1.funcionpublica.gov.co/eva/gestorNormativo/gestor-normativo" target="_blank" rel="noopener noreferrer">Consultar Gestor Normativo <span class="sr-only">(abre en una pestaña nueva)</span></a></div></article>
+          <article><span aria-hidden="true">🏢</span><div><h3>Régimen Legal de Bogotá</h3><p>Consulta normativa, doctrina y jurisprudencia distrital administrada por la Secretaría Jurídica Distrital.</p><a href="https://sisjur.bogotajuridica.gov.co/sisjur/index.jsp" target="_blank" rel="noopener noreferrer">Consultar Régimen Legal <span class="sr-only">(abre en una pestaña nueva)</span></a></div></article>
+          <article><span aria-hidden="true">⚖️</span><div><h3>Rama Judicial</h3><p>Sistema institucional de consulta jurisprudencial de la Rama Judicial.</p><a href="https://jurisprudencia.ramajudicial.gov.co/WebRelatoria/csj/index.html" target="_blank" rel="noopener noreferrer">Consultar jurisprudencia Rama Judicial <span class="sr-only">(abre en una pestaña nueva)</span></a></div></article>
+          <article><span aria-hidden="true">🏛️</span><div><h3>Presidencia / DAPRE</h3><p>Sección oficial de normativa de Presidencia, con decretos y actos publicados por el DAPRE.</p><a href="https://dapre.presidencia.gov.co/normativa" target="_blank" rel="noopener noreferrer">Consultar normativa de Presidencia <span class="sr-only">(abre en una pestaña nueva)</span></a></div></article>
+        </div>
+        <div class="source-checklist"><h3>Lista de verificación</h3><ol><li>Confirma que el dominio corresponda a una entidad oficial.</li><li>Identifica número, fecha, autoridad y tipo de documento.</li><li>Consulta el estado informado, afectaciones, modificaciones o decisiones posteriores cuando aplique.</li><li>Registra el enlace y la fecha de consulta.</li><li>Contrasta la información cuando existan versiones diferentes o dudas sobre aplicabilidad.</li></ol></div>
+      </section>
+
+      <section class="section" id="privacidad">
+        <div class="content-header"><h2>Privacidad y datos</h2><p>Información clara sobre cómo se guarda tu avance en la versión local de LEXIA.</p></div>
+        <div class="privacy-grid">
+          <article><h3>¿Qué se guarda?</h3><p>Respuestas de actividades, mejores resultados de autoevaluación, orientación inicial, reflexiones y avance de la herramienta.</p></article>
+          <article><h3>¿Dónde se guarda?</h3><p>En el almacenamiento de este navegador y dispositivo. La información no se transmite desde esta versión local.</p></article>
+          <article><h3>¿Durante cuánto tiempo?</h3><p>Hasta que borres los datos del navegador o uses la opción “Reiniciar datos locales”.</p></article>
+          <article><h3>¿Cómo hago una copia?</h3><p>En Progreso puedes descargar un resumen del progreso antes de cambiar de dispositivo o borrar datos. Esta descarga no equivale a una copia completa de todas las respuestas.</p></article>
+        </div>
+        <div class="privacy-actions"><button class="secondary-btn" data-section-target="progreso">Ir a progreso y respaldo</button></div>
+      </section>
+    </main>
+
+    <aside class="right-panel" aria-label="Resumen de LEXIA">
+      <div class="widget lexia-widget"><img src="assets/lexia-variantes/lexia-mini.png" alt="Lexia"><div><span>Lexia te acompaña</span><p>Te daré pistas, recordatorios y criterios para consultar fuentes jurídicas con rigor.</p></div></div>
+      <div class="widget"><div class="widget-title"><h3>Ruta recomendada</h3></div><p id="routeRecommendation">Realiza la orientación inicial para recibir una recomendación.</p></div>
+      <div class="widget"><div class="widget-title"><h3>Próximas acciones</h3></div><ul class="activity-mini" id="nextActions"></ul></div>
+      <div class="widget"><div class="widget-title"><h3>Ayuda rápida</h3></div><p>Tu avance se guarda automáticamente en este dispositivo para que puedas continuar después.</p></div>
+    </aside>
+  </div>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
+  <dialog id="activityDialog" class="app-dialog" aria-labelledby="activityDialogTitle"><form method="dialog" class="dialog-shell"><button class="dialog-close" value="cancel" aria-label="Cerrar actividad">×</button><div id="activityDialogContent"></div></form></dialog>
+  <dialog id="utilityDialog" class="app-dialog" aria-labelledby="utilityDialogTitle"><form method="dialog" class="dialog-shell"><button class="dialog-close" value="cancel" aria-label="Cerrar ventana">×</button><div id="utilityDialogContent"></div></form></dialog>
+  <script src="course-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

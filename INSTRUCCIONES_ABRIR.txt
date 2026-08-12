@@ -1,0 +1,39 @@
+INSTRUCCIONES RAPIDAS PARA ABRIR LEXIA
+
+LEXIA - ALFABETIZACION JURIDICA DIGITAL
+Version 1.0 - agosto de 2026
+
+OPCION RAPIDA
+1. Clic derecho sobre el archivo ZIP.
+2. Selecciona "Extraer todo...".
+3. Abre la carpeta extraida.
+4. Haz doble clic en index.html.
+
+OPCION RECOMENDADA PARA PRESENTACION
+1. Extrae el ZIP completo.
+2. Abre la carpeta extraida.
+3. Sirve la carpeta mediante HTTP local.
+4. Abre la direccion local en el navegador.
+
+Ejemplo con Python:
+python -m http.server 8000
+
+Despues abre:
+http://localhost:8000
+
+Si usas Windows y el comando anterior no funciona, prueba:
+py -m http.server 8000
+
+NO HAGAS ESTO
+- No abras index.html directamente desde el ZIP.
+- No copies solo index.html a otra carpeta.
+- No cambies el nombre ni muevas la carpeta assets.
+- No compartas archivos sueltos.
+
+SI ALGO SE VE MAL
+Si LEXIA se ve sin colores, sin diseno o con imagenes rotas, casi siempre significa que no se extrajo el ZIP completo o que se movieron archivos de la carpeta.
+
+AVISO SOBRE GUARDADO LOCAL
+LEXIA guarda el progreso en este navegador y dispositivo.
+Si el navegador no permite guardar el progreso en modo local, LEXIA mostrara un aviso.
+Podras usar la herramienta, pero tus respuestas podrian no conservarse al cerrar la ventana.

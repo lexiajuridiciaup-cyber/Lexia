@@ -1,0 +1,6 @@
+*.zip
+admin.html
+admin.css
+admin.js
+.DS_Store
+Thumbs.db
