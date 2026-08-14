@@ -68,7 +68,7 @@
 .menu-item.active>span:first-child{background:linear-gradient(135deg,var(--teal),#6ed4da);color:#fff;box-shadow:0 8px 16px rgba(31,166,173,.24)}
 .progress-card{margin-top:24px;padding:18px;border:1px solid #dfeaf2;background:linear-gradient(180deg,#fff,#f7fcfd);box-shadow:0 14px 28px rgba(6,43,95,.08)}
 .progress-card p{display:flex;align-items:center;gap:8px;color:var(--blue-900);font-size:14px;margin-bottom:12px}
-.progress-card p:before{content:"ðŸ“";width:28px;height:28px;display:grid;place-items:center;border-radius:10px;background:#eaf6fb}
+.progress-card p:before{content:"\1F4CD";width:28px;height:28px;display:grid;place-items:center;border-radius:10px;background:#eaf6fb}
 .circle-progress{width:104px;height:104px}
 .circle-progress:after{width:76px;height:76px}
 .circle-progress span{font-size:24px}
